@@ -2,7 +2,7 @@
   <img src="img/banner.gif" width="100%" alt="Black and white pixel art with yolk yellow. An egg plays on a handheld next to its two servers, with a mug of coffee on top of one. The coffee spills and both servers go dark. The egg fixes them with a wrench, takes the mug to a bún bò stall, slurps a bowl while it is there, and a cook in a conical hat pours a new coffee. The egg drinks it, puts the mug right back on top of the server and plays on. The mug fills up by magic, and it all happens again.">
 </p>
 
-<h3 align="center">Hi, I'm Hung, also known as Eggie.</h3>
+<h3 align="center">Hi, I'm Hung, aka Eggie.</h3>
 
 <p align="center">
   <b>Senior Software Engineer · Homelabber · Handheld tinkerer</b>
