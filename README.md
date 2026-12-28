@@ -10,7 +10,7 @@
 
 <p align="center">
   AI took my coding, so I'm back to problem solving.<br>
-  I spend my free time on apps I want to use myself, a homelab in one mini PC,<br>
+  I spend my free time on apps I want to use myself, my homelab,<br>
   and gaming, currently VERY into handheld emulators.
 </p>
 
