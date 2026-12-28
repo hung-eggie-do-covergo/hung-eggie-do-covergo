@@ -43,7 +43,7 @@
     <td>A free mod that turns the AYN Thor's second screen into a touch companion: bag, crafting, shops, people and more.</td>
   </tr>
   <tr>
-    <td align="center" width="64"><a href="https://github.com/hung-eggie-do-covergo/wildermyth-android"><img src="img/wildermyth.png" width="40" height="40" alt=""></a></td>
+    <td align="center" width="64"><a href="https://github.com/hung-eggie-do-covergo/wildermyth-android"><img src="img/wildermyth.svg" width="40" height="40" alt=""></a></td>
     <td width="170"><a href="https://github.com/hung-eggie-do-covergo/wildermyth-android"><b>Wildermyth on Android</b></a></td>
     <td>An unofficial launcher for the AYN Thor, with Steam cloud saves, achievements, DLC and a controller. Bring your own game.</td>
   </tr>
