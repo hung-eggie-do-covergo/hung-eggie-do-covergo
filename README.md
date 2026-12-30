@@ -37,6 +37,16 @@
     <td>A browser you and your agents share. The agent gets stuck at a login, you sign in from your iPad, and it carries on.</td>
   </tr>
   <tr>
+    <td align="center" width="64"><a href="https://github.com/hung-eggie-do-covergo/rex-recorder"><img src="img/rex-recorder.svg" width="40" height="40" alt=""></a></td>
+    <td width="170"><a href="https://github.com/hung-eggie-do-covergo/rex-recorder"><b>rex-recorder</b></a></td>
+    <td>Your voice, whenever an agent needs it. It asks for a line, you say it on your iPad, and it gets the take.</td>
+  </tr>
+  <tr>
+    <td align="center" width="64"><a href="https://github.com/hung-eggie-do-covergo/rex-dailies"><img src="img/rex-dailies.svg" width="40" height="40" alt=""></a></td>
+    <td width="170"><a href="https://github.com/hung-eggie-do-covergo/rex-dailies"><b>rex-dailies</b></a></td>
+    <td>Your agent cuts a video, you point at the frame that's off, and it gets the note.</td>
+  </tr>
+  <tr>
     <td align="center" width="64"><a href="https://github.com/hung-eggie-do-covergo/stardew-thor-dual-screen"><img src="img/stardew.png" width="40" height="40" alt=""></a></td>
     <td width="170"><a href="https://github.com/hung-eggie-do-covergo/stardew-thor-dual-screen"><b>Stardew Valley, dual screen</b></a></td>
     <td>A free mod that turns the AYN Thor's second screen into a touch companion: bag, crafting, shops, people and more.</td>
